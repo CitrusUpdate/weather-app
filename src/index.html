@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pogoda</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="startApp()">
+    <div class="container">
+        <table class="weather-table">
+            <tr class="row-info">
+                <td class="align-middle">
+                    <img src="" id="currentWeatherImg" alt="Ikona pogody">
+                </td>
+
+                <td id="city-cell" class="align-middle">
+                    <a href="#" id="locationLink" target="_blank"></a>
+                </td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Temperatura:</td>
+                <td class="align-middle"><span id="temp"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Wilgotność:</td>
+                <td class="align-middle"><span id="humidity"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Ciśnienie:</td>
+                <td class="align-middle"><span id="pressure"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Zachmurzenie:</td>
+                <td class="align-middle"><span id="cloudsPerc"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Szybkość wiatru:</td>
+                <td class="align-middle"><span id="windSpeed"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Wschód słońca:</td>
+                <td class="align-middle"><span id="sunRise"></span></td>
+            </tr>
+
+            <tr class="row-info">
+                <td class="align-middle">Zachód słońca:</td>
+                <td class="align-middle"><span id="sunSet"></span></td>
+            </tr>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
